@@ -1,4 +1,4 @@
-// Данные пользователей, их аватары, превью, соцсети и информация
+// Данные 8 пользователей, их аватары, превью, соцсети и информация
 const usersData = {
     user1: {
         name: 'Adaman',
@@ -7,15 +7,15 @@ const usersData = {
         socials: [
             { label: 'VK', url: 'https://vk.com' },
             { label: 'TG', url: 'https://t.me' },
-            { label: 'Art', url: '' } // пустая ссылка -> "Ссылка не действительна"
+            { label: 'Art', url: '' }
         ],
         works: [
-            'https://picsum.photos/500/500?random=1',
-            'https://picsum.photos/500/500?random=2',
-            'https://picsum.photos/500/500?random=3',
-            'https://picsum.photos/500/500?random=4',
-            'https://picsum.photos/500/500?random=5',
-            'https://picsum.photos/500/500?random=6'
+            'https://picsum.photos/seed/adaman1/500/500',
+            'https://picsum.photos/seed/adaman2/500/500',
+            'https://picsum.photos/seed/adaman3/500/500',
+            'https://picsum.photos/seed/adaman4/500/500',
+            'https://picsum.photos/seed/adaman5/500/500',
+            'https://picsum.photos/seed/adaman6/500/500'
         ]
     },
     user2: {
@@ -27,10 +27,11 @@ const usersData = {
             { label: 'TG', url: 'https://t.me' }
         ],
         works: [
-            'https://picsum.photos/500/500?random=7',
-            'https://picsum.photos/500/500?random=8',
-            'https://picsum.photos/500/500?random=9',
-            'https://picsum.photos/500/500?random=10'
+            'https://picsum.photos/seed/artist2_1/500/500',
+            'https://picsum.photos/seed/artist2_2/500/500',
+            'https://picsum.photos/seed/artist2_3/500/500',
+            'https://picsum.photos/seed/artist2_4/500/500',
+            'https://picsum.photos/seed/artist2_5/500/500'
         ]
     },
     user3: {
@@ -42,11 +43,11 @@ const usersData = {
             { label: 'Inst', url: '' }
         ],
         works: [
-            'https://picsum.photos/500/500?random=11',
-            'https://picsum.photos/500/500?random=12',
-            'https://picsum.photos/500/500?random=13',
-            'https://picsum.photos/500/500?random=14',
-            'https://picsum.photos/500/500?random=15'
+            'https://picsum.photos/seed/void1/500/500',
+            'https://picsum.photos/seed/void2/500/500',
+            'https://picsum.photos/seed/void3/500/500',
+            'https://picsum.photos/seed/void4/500/500',
+            'https://picsum.photos/seed/void5/500/500'
         ]
     },
     user4: {
@@ -58,12 +59,76 @@ const usersData = {
             { label: 'TG', url: '' }
         ],
         works: [
-            'https://picsum.photos/500/500?random=16',
-            'https://picsum.photos/500/500?random=17',
-            'https://picsum.photos/500/500?random=18',
-            'https://picsum.photos/500/500?random=19',
-            'https://picsum.photos/500/500?random=20',
-            'https://picsum.photos/500/500?random=21'
+            'https://picsum.photos/seed/m4wer1/500/500',
+            'https://picsum.photos/seed/m4wer2/500/500',
+            'https://picsum.photos/seed/m4wer3/500/500',
+            'https://picsum.photos/seed/m4wer4/500/500',
+            'https://picsum.photos/seed/m4wer5/500/500',
+            'https://picsum.photos/seed/m4wer6/500/500'
+        ]
+    },
+    user5: {
+        name: 'PixelFox',
+        avatar: 'images/Creator_5.jpg',
+        info: 'Пиксель-арт, фурри и ретро-игры.\n\nСоздаю спрайты и небольшие анимации для инди-проектов.',
+        socials: [
+            { label: 'VK', url: 'https://vk.com' },
+            { label: 'TG', url: 'https://t.me' },
+            { label: 'Boosty', url: '' }
+        ],
+        works: [
+            'https://picsum.photos/seed/pixelfox1/500/500',
+            'https://picsum.photos/seed/pixelfox2/500/500',
+            'https://picsum.photos/seed/pixelfox3/500/500',
+            'https://picsum.photos/seed/pixelfox4/500/500'
+        ]
+    },
+    user6: {
+        name: 'LunaArt',
+        avatar: 'images/Creator_6.jpg',
+        info: 'Нежные акварельные иллюстрации, звёзды и ночное небо.\n\nРисую обложки, постеры и открытки.',
+        socials: [
+            { label: 'TG', url: 'https://t.me' },
+            { label: 'Inst', url: 'https://instagram.com' }
+        ],
+        works: [
+            'https://picsum.photos/seed/lunaart1/500/500',
+            'https://picsum.photos/seed/lunaart2/500/500',
+            'https://picsum.photos/seed/lunaart3/500/500',
+            'https://picsum.photos/seed/lunaart4/500/500',
+            'https://picsum.photos/seed/lunaart5/500/500'
+        ]
+    },
+    user7: {
+        name: 'Kaiman',
+        avatar: 'images/Creator_7.jpg',
+        info: 'Мрачный стиль, монстры и персонажи в духе тёмного фэнтези.\n\nЛюблю детализацию и работу с тенями.',
+        socials: [
+            { label: 'VK', url: '' },
+            { label: 'Art', url: '' }
+        ],
+        works: [
+            'https://picsum.photos/seed/kaiman1/500/500',
+            'https://picsum.photos/seed/kaiman2/500/500',
+            'https://picsum.photos/seed/kaiman3/500/500',
+            'https://picsum.photos/seed/kaiman4/500/500'
+        ]
+    },
+    user8: {
+        name: 'Shiro_Neko',
+        avatar: 'images/Creator_8.jpg',
+        info: 'Милые чиби, коты и пастельные цвета.\n\nДелаю стикерпаки и аватарки на заказ.',
+        socials: [
+            { label: 'TG', url: 'https://t.me' },
+            { label: 'VK', url: 'https://vk.com' },
+            { label: 'Inst', url: '' }
+        ],
+        works: [
+            'https://picsum.photos/seed/shironeko1/500/500',
+            'https://picsum.photos/seed/shironeko2/500/500',
+            'https://picsum.photos/seed/shironeko3/500/500',
+            'https://picsum.photos/seed/shironeko4/500/500',
+            'https://picsum.photos/seed/shironeko5/500/500'
         ]
     }
 };
@@ -84,7 +149,7 @@ const modalCaption = document.getElementById('modalCaption');
 const closeModal = document.getElementById('closeModal');
 const toast = document.getElementById('toast');
 
-// Показать всплывающее сообщение
+// Всплывающее сообщение
 let toastTimeout = null;
 function showToast(message) {
     toast.textContent = message;
@@ -95,11 +160,19 @@ function showToast(message) {
     }, 2600);
 }
 
+// Fallback для аватара, если файла ещё нет в папке images/
+function attachAvatarFallback(img, seed) {
+    img.addEventListener('error', function handler() {
+        img.removeEventListener('error', handler);
+        img.src = `https://picsum.photos/seed/${encodeURIComponent(seed)}/200/200`;
+    });
+}
+
 // Отрисовка главного экрана с превью (по 3 картинки под аватаром)
 function renderUsers() {
     usersGrid.innerHTML = '';
 
-    Object.keys(usersData).forEach(userId => {
+    Object.keys(usersData).forEach((userId, index) => {
         const user = usersData[userId];
 
         const card = document.createElement('div');
@@ -110,7 +183,11 @@ function renderUsers() {
         const avatarDiv = document.createElement('div');
         avatarDiv.className = 'user-avatar';
         avatarDiv.title = `Открыть портфолио: ${user.name}`;
-        avatarDiv.innerHTML = `<img src="${user.avatar}" alt="${user.name}">`;
+        const avatarImg = document.createElement('img');
+        avatarImg.src = user.avatar;
+        avatarImg.alt = user.name;
+        attachAvatarFallback(avatarImg, user.name + '_' + index);
+        avatarDiv.appendChild(avatarImg);
         avatarDiv.addEventListener('click', () => openPortfolio(userId));
 
         // Никнейм
@@ -147,6 +224,7 @@ function openPortfolio(userId) {
     // Шапка: аватар и никнейм
     currentAvatar.src = user.avatar;
     currentAvatar.alt = user.name;
+    attachAvatarFallback(currentAvatar, user.name + '_header');
     currentName.textContent = user.name;
 
     // Соцсети справа сверху
@@ -154,6 +232,7 @@ function openPortfolio(userId) {
     user.socials.forEach(social => {
         const btn = document.createElement('button');
         btn.className = 'social-btn';
+        btn.type = 'button';
         btn.textContent = social.label;
         btn.title = social.url ? `Перейти: ${social.label}` : 'Ссылка не действительна';
 
@@ -185,7 +264,11 @@ function openPortfolio(userId) {
     // Информация от художника справа
     artistInfoContent.textContent = user.info || 'Информация пока не добавлена.';
 
+    // Сброс прокрутки галереи и инфо
+    portfolioGallery.scrollTop = 0;
+
     // Переход на экран портфолио
+    document.body.classList.add('portfolio-open');
     usersScreen.style.transform = 'translateX(-100%)';
     usersScreen.style.opacity = '0';
     portfolioScreen.classList.add('active');
@@ -196,6 +279,7 @@ backButton.addEventListener('click', () => {
     portfolioScreen.classList.remove('active');
     usersScreen.style.transform = 'translateX(0)';
     usersScreen.style.opacity = '1';
+    document.body.classList.remove('portfolio-open');
 });
 
 // Модальное окно для детального просмотра рисунка
@@ -203,21 +287,25 @@ function openImageModal(src, caption) {
     modalImage.src = src;
     modalCaption.textContent = caption;
     imageModal.classList.add('active');
+    document.body.classList.add('modal-open');
 }
 
-closeModal.addEventListener('click', () => {
+function closeImageModal() {
     imageModal.classList.remove('active');
-});
+    document.body.classList.remove('modal-open');
+}
+
+closeModal.addEventListener('click', closeImageModal);
 
 imageModal.addEventListener('click', (e) => {
     if (e.target === imageModal) {
-        imageModal.classList.remove('active');
+        closeImageModal();
     }
 });
 
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-        imageModal.classList.remove('active');
+        closeImageModal();
     }
 });
 
