@@ -4,65 +4,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Галерея художников</title>
+    <title>Художники — Портфолио</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Главный экран с пользователями -->
+    <!-- Главный экран: список художников (Макет 1) -->
     <div class="users-screen" id="usersScreen">
-        <h1>Пользователи</h1>
-        <div class="users-grid">
-            <div class="user-card" data-user="user1">
-                <div class="user-avatar">
-                    <img src="images/Creator_1.jpg" alt="User 1">
-                </div>
-                <span class="user-name">Adaman</span>
-            </div>
-            <div class="user-card" data-user="user2">
-                <div class="user-avatar">
-                    <img src="images/Creator_2.jpg" alt="User 2">
-                </div>
-                <span class="user-name">Художник 2</span>
-            </div>
-            <div class="user-card" data-user="user3">
-                <div class="user-avatar">
-                    <img src="images/Creator_3.jpg" alt="User 3">
-                </div>
-                <span class="user-name">Void</span>
-            </div>
-            <div class="user-card" data-user="user4">
-                <div class="user-avatar">
-                    <img src="images/Creator_4.jpg" alt="User 4">
-                </div>
-                <span class="user-name">M4wer</span>
-            </div>
+        <h1>Художники</h1>
+        <div class="users-grid" id="usersGrid">
+            <!-- Карточки пользователей генерируются через JS -->
         </div>
     </div>
-    
-    <!-- Экран портфолио -->
+
+    <!-- Экран портфолио пользователя (Макет 2) -->
     <div class="portfolio-screen" id="portfolioScreen">
-        <div class="portfolio-header">
-            <div class="back-button" id="backButton">← Назад</div>
-            <div class="current-user" id="currentUser">
+        <!-- Верхняя шапка -->
+        <header class="portfolio-header">
+            <button class="back-button" id="backButton">← Назад</button>
+
+            <div class="current-user">
                 <div class="current-user-avatar">
                     <img src="" alt="" id="currentAvatar">
                 </div>
                 <span class="current-user-name" id="currentName"></span>
             </div>
-        </div>
 
-        <div class="portfolio-gallery" id="portfolioGallery">
-            <!-- Галерея будет заполнена через JavaScript -->
-        </div>
+            <div class="social-links" id="socialLinks">
+                <!-- Иконки соцсетей генерируются через JS -->
+            </div>
+        </header>
+
+        <!-- Основная область: галерея слева + инфо справа -->
+        <main class="portfolio-body">
+            <section class="portfolio-gallery" id="portfolioGallery">
+                <!-- Картинки пользователя генерируются через JS -->
+            </section>
+
+            <aside class="artist-info">
+                <h2>Информация от художника</h2>
+                <div class="artist-info-content" id="artistInfoContent"></div>
+            </aside>
+        </main>
     </div>
 
-    <!-- Модальное окно для просмотра изображений -->
+    <!-- Модальное окно для детального просмотра рисунка -->
     <div class="modal" id="imageModal">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="modalImage">
+        <span class="close" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Просмотр рисунка">
         <div class="modal-caption" id="modalCaption"></div>
     </div>
+
+    <!-- Всплывающее уведомление (для "Ссылка не действительна") -->
+    <div class="toast" id="toast"></div>
 
     <script src="script.js"></script>
 </body>
