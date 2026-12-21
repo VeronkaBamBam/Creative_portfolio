@@ -4,28 +4,43 @@
     box-sizing: border-box;
 }
 
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
 body {
     font-family: 'Arial', sans-serif;
     background-color: #ffffff;
     color: #111;
     min-height: 100vh;
     overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body.modal-open,
+body.portfolio-open {
+    overflow: hidden;
 }
 
 /* ================= ГЛАВНЫЙ ЭКРАН (Макет 1) ================= */
 .users-screen {
+    width: 100%;
     min-height: 100vh;
-    padding: 40px 20px 60px;
+    padding: 50px 20px 90px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: flex-start; /* Важно: верхнее выравнивание для прокрутки вниз */
     transition: transform 0.6s ease, opacity 0.6s ease;
+    will-change: transform;
 }
 
 .users-screen h1 {
     font-size: 3rem;
     font-weight: 700;
-    margin-bottom: 50px;
+    margin-bottom: 55px;
     text-align: center;
     color: #111;
 }
@@ -33,7 +48,7 @@ body {
 .users-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 50px 40px;
+    gap: 60px 45px;
     max-width: 1100px;
     width: 100%;
 }
@@ -45,14 +60,15 @@ body {
 }
 
 .user-avatar {
-    width: 130px;
-    height: 130px;
+    width: 135px;
+    height: 135px;
     border-radius: 50%;
     border: 3px solid #111;
     overflow: hidden;
     cursor: pointer;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     background: #f0f0f0;
+    flex-shrink: 0;
 }
 
 .user-avatar:hover {
@@ -73,6 +89,7 @@ body {
     font-weight: 700;
     cursor: pointer;
     transition: color 0.2s;
+    text-align: center;
 }
 
 .user-name:hover {
@@ -134,6 +151,7 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+    flex-shrink: 0;
 }
 
 .back-button {
@@ -145,6 +163,7 @@ body {
     cursor: pointer;
     border-radius: 25px;
     transition: background 0.2s, transform 0.2s;
+    white-space: nowrap;
 }
 
 .back-button:hover {
@@ -202,7 +221,7 @@ body {
     font-weight: 700;
     font-size: 0.9rem;
     cursor: pointer;
-    transition: background 0.2s, transform 0.2s;
+    transition: background 0.2s, transform 0.2s, color 0.2s;
     color: #111;
     user-select: none;
 }
@@ -223,7 +242,7 @@ body {
     overflow: hidden;
 }
 
-/* Сетка картинок слева (2 колонки как на Макете 2) */
+/* Сетка картинок слева (2 колонки) */
 .portfolio-gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -368,6 +387,7 @@ body {
 @media (max-width: 900px) {
     .users-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 45px 30px;
     }
 
     .portfolio-body {
@@ -383,6 +403,7 @@ body {
 
     .artist-info {
         max-height: none;
+        overflow-y: visible;
     }
 
     .portfolio-header {
@@ -399,13 +420,19 @@ body {
 }
 
 @media (max-width: 560px) {
+    .users-screen {
+        padding: 30px 15px 60px;
+    }
+
     .users-screen h1 {
         font-size: 2rem;
+        margin-bottom: 35px;
     }
 
     .users-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 45px;
+        max-width: 320px;
     }
 
     .portfolio-gallery {
