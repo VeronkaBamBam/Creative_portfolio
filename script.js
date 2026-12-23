@@ -154,7 +154,7 @@ const usersData = {
     user8: {
         name: 'Shiro_Neko',
         avatar: 'images/icons/Creator_8.jpg',
-        background: 'images/backgrounds/Creator_5_background.png',
+        background: 'images/backgrounds/Creator_8_background.png',
         previews: [
             'images/art/mini/Creator_8_art_1mini.jpg',
             'images/art/mini/Creator_8_art_2mini.jpg',
