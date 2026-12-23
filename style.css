@@ -226,40 +226,6 @@ body.portfolio-open {
     flex-shrink: 0;
 }
 
-/* == Индивидуальный фон и полупрозрачная шапка для 5-го пользователя == */
-.portfolio-screen.custom-bg {
-    background: transparent;
-    overflow: hidden;
-}
-
-.portfolio-screen.custom-bg::before {
-    content: "";
-    position: absolute;
-    inset: -30px;
-    background-image: var(--portfolio-bg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    filter: blur(15px);
-    opacity: 0.4;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.portfolio-screen.custom-bg .portfolio-header,
-.portfolio-screen.custom-bg .portfolio-body {
-    position: relative;
-    z-index: 1;
-}
-
-/* Полупрозрачная верхняя панель; текст и иконки остаются непрозрачными */
-.portfolio-screen.custom-bg .portfolio-header {
-    background-color: rgba(204, 204, 204, 0.35);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-bottom: 3px solid rgba(17, 17, 17, 0.35);
-}
-
 .back-button {
     background: #ffffff;
     border: 2px solid #111;
@@ -365,17 +331,15 @@ body.portfolio-open {
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
     align-content: start;
-    align-items: start;
     overflow-y: auto;
-    padding: 10px 10px 24px 0; /* сверху запас, чтобы подъём картинки не обрезался */
-    min-width: 0;
+    padding-right: 10px;
+    padding-bottom: 20px;
 }
 
 .portfolio-item {
-    position: relative;
-    z-index: 1;
     aspect-ratio: 1 / 1;
     border: 3px solid #111;
+    border-radius: 20px; /* скруглённые углы работы */
     overflow: hidden;
     cursor: pointer;
     background: #f9f9f9;
@@ -383,13 +347,8 @@ body.portfolio-open {
 }
 
 .portfolio-item:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22);
-    z-index: 2;
-}
-
-.portfolio-item:active {
-    transform: translateY(-4px);
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .portfolio-item img {
@@ -397,12 +356,13 @@ body.portfolio-open {
     height: 100%;
     object-fit: cover;
     display: block;
-    pointer-events: none;
+    border-radius: inherit; /* картинка обрезается по скруглению */
 }
 
 /* Окошко "Информация от художника" справа */
 .artist-info {
     border: 3px solid #111;
+    border-radius: 20px; /* скруглённые углы окошка Info */
     padding: 25px;
     overflow-y: auto;
     background: #fafafa;
@@ -442,50 +402,13 @@ body.portfolio-open {
     padding: 20px;
 }
 
-.modal-viewer {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    width: 100%;
-    max-width: 94vw;
-}
-
 .modal-content {
-    max-width: min(78vw, 900px);
-    max-height: 78vh;
+    max-width: 90%;
+    max-height: 80vh;
     object-fit: contain;
     border: 3px solid #fff;
     background: #111;
     animation: zoomIn 0.25s ease;
-}
-
-.modal-nav {
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    border: 2px solid #fff;
-    background: rgba(0, 0, 0, 0.45);
-    color: #fff;
-    font-size: 1.5rem;
-    line-height: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    flex-shrink: 0;
-    transition: background 0.2s ease, transform 0.2s ease;
-    user-select: none;
-    padding: 0;
-}
-
-.modal-nav:hover {
-    background: rgba(255, 255, 255, 0.22);
-    transform: scale(1.08);
-}
-
-.modal-nav:active {
-    transform: scale(0.96);
 }
 
 @keyframes zoomIn {
@@ -510,7 +433,6 @@ body.portfolio-open {
     cursor: pointer;
     line-height: 1;
     transition: color 0.2s;
-    z-index: 10;
 }
 
 .close:hover {
@@ -624,25 +546,5 @@ body.portfolio-open {
         width: 44px;
         height: 44px;
         border-width: 2px;
-    }
-
-    .modal-viewer {
-        gap: 8px;
-    }
-
-    .modal-nav {
-        width: 40px;
-        height: 40px;
-        font-size: 1.15rem;
-    }
-
-    .modal-content {
-        max-width: calc(100vw - 110px);
-    }
-
-    .close {
-        top: 12px;
-        right: 20px;
-        font-size: 38px;
     }
 }
