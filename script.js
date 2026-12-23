@@ -69,24 +69,24 @@ const usersData = {
     },
     user5: {
         name: 'DeersphereStudios',
-        avatar: 'images/Creator_5.jpg',
+        avatar: 'images/icons/Creator_5.jpg',
         previews: [
-            'images/Creator_5_mini_1.jpg',
-            'images/Creator_5_mini_2.jpg',
-            'images/Creator_5_mini_3.jpg'
+            'images/art/mini/Creator_5_mini_1.jpg',
+            'images/art/mini/Creator_5_mini_2.jpg',
+            'images/art/mini/Creator_5_mini_3.jpg'
         ],
-        info: 'DeersphereStudios — автор комиксов и иллюстраций с Майклом (Mychael) и светлячком (firefly).\n\nРаботы в синих и тёплых тонах, короткие комиксы и зарисовки персонажей.\n\n⚠️ Все работы помечены: «Не для коммерческого использования».',
+        info: 'DeersphereStudios — hiya im cheea! (they/them) | 25+ | currently working on Mushroom Oasis on itch.io 🍄❤️ this blog will mostly be doodles, quick updates and behind-the-scenes for ongoing projects!',
         socials: [
-            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
-            { label: 'Tumblr', url: 'https://tumblr.com', icon: 'images/social_tumblr.jpg' },
-            { label: 'VK', url: '', icon: 'images/social_vk.jpg' } // пустая ссылка -> "Ссылка не действительна"
+            { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
+            { label: 'Tumblr', url: 'https://deerspherestudios.tumblr.com', icon: 'images/icons/tm_icon.jpg' },
+            { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' } // пустая ссылка -> "Ссылка не действительна"
         ],
         works: [
-            'images/Creator_5_work_1.jpg',
-            'images/Creator_5_work_2.jpg',
-            'images/Creator_5_work_3.jpg',
-            'images/Creator_5_work_4.jpg',
-            'images/Creator_5_work_5.jpg'
+            'images/art/mini/Creator_5_mini_1.jpg',
+            'images/art/mini/Creator_5_mini_2.jpg',
+            'images/art/mini/Creator_5_mini_3.jpg',
+            'images/art/mini/Creator_5_mini_4.jpg',
+            'images/art/mini/Creator_5_mini_5.jpg'
         ]
     },
     user6: {
