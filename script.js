@@ -12,7 +12,7 @@ const usersData = {
         socials: [
             { label: 'X', url: 'https://x.com/Adaman_anime', icon: 'images/icons/x_icon.jpg' },
             { label: 'TG', url: 'https://t.me/adamanhalupa', icon: 'images/icons/tg_icon.jpg' },
-            { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
+            { label: 'Tumblr', url: 'https://www.tumblr.com/adamanka', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/adaman1/500/500',
