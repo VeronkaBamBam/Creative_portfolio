@@ -155,9 +155,9 @@ const usersData = {
         name: 'Shiro_Neko',
         avatar: 'images/icons/Creator_8.jpg',
         previews: [
-            'images/art/mini/Creator_5_art_1mini.jpg',
-            'images/art/mini/Creator_5_art_2mini.jpg',
-            'images/art/mini/Creator_5_art_3mini.jpg'
+            'images/art/mini/Creator_8_art_1mini.jpg',
+            'images/art/mini/Creator_8_art_2mini.jpg',
+            'images/art/mini/Creator_8_art_3mini.jpg'
         ],
         info: 'Милые чиби, коты и пастельные цвета.\n\nДелаю стикерпаки и аватарки на заказ.',
         socials: [
@@ -166,11 +166,9 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            'https://picsum.photos/seed/shironeko1/500/500',
-            'https://picsum.photos/seed/shironeko2/500/500',
-            'https://picsum.photos/seed/shironeko3/500/500',
-            'https://picsum.photos/seed/shironeko4/500/500',
-            'https://picsum.photos/seed/shironeko5/500/500'
+            'images/art/mini/Creator_8_art_1mini.jpg',
+            'images/art/mini/Creator_8_art_2mini.jpg',
+            'images/art/mini/Creator_8_art_3mini.jpg'
         ]
     }
 };
