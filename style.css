@@ -216,7 +216,8 @@ body.portfolio-open {
 .portfolio-header {
     background-color: #cccccc;
     border-bottom: 3px solid #111;
-    padding: 12px 30px 12px 220px; /* слева место под панель громкости */
+    padding: 12px 30px 12px 220px;
+    /* слева место под панель громкости */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -229,7 +230,7 @@ body.portfolio-open {
     overflow: hidden;
 }
 
-/* Режим 1: фон-картинка с лёгким размытием */
+/* Вариант 1: фон-картинка с лёгким размытием */
 .portfolio-screen.custom-bg.bg-image {
     background: #ffffff;
 }
@@ -250,7 +251,7 @@ body.portfolio-open {
     pointer-events: none;
 }
 
-/* Режим 2: сплошная заливка одним цветом */
+/* Вариант 2: сплошная заливка одним цветом */
 .portfolio-screen.custom-bg.bg-color {
     background-color: var(--portfolio-bg-color);
 }
@@ -421,7 +422,7 @@ body.portfolio-open {
     pointer-events: none;
 }
 
-/* Окошко "Информация от художника" справа */
+/* Окошко "Info" справа */
 .artist-info {
     border: 3px solid #111;
     border-radius: 20px;
