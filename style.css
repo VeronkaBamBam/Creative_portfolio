@@ -64,7 +64,7 @@ body.portfolio-open {
 .users-header h1 {
     /* Текст полностью непрозрачный */
     opacity: 1;
-    color: #111;
+    color: #ffffff;
     font-size: 2.5rem;
     font-weight: 700;
     text-align: center;
@@ -124,6 +124,8 @@ body.portfolio-open {
     cursor: pointer;
     transition: color 0.2s;
     text-align: center;
+    color: #ffffff;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.65);
 }
 
 .user-name:hover {
