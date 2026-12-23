@@ -50,10 +50,10 @@ body.portfolio-open {
     top: 0;
     z-index: 50;
     width: 100%;
-    background-color: rgba(0, 0, 139, 0.55);
+    background-color: rgba(53, 36, 106, 0.55); 
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    border-bottom: 3px solid rgba(0, 0, 139, 0.8);
+    border-bottom: 3px solid rgba(53, 36, 106, 0.55);
     padding: 18px 30px;
     display: flex;
     align-items: center;
