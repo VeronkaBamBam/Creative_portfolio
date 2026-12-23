@@ -36,12 +36,13 @@ body.portfolio-open {
     will-change: transform;
 
     /* Фон главной страницы */
-    background-image: url('images/background.jpg');
+    background-image: url('images/backgrounds/background.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-color: #ffffff; /* запасной цвет, если картинка не загрузится */
+    background-color: #ffffff;
+    /* запасной цвет, если картинка не загрузится */
 }
 
 /* Верхняя полупрозрачная панель */
@@ -50,7 +51,7 @@ body.portfolio-open {
     top: 0;
     z-index: 50;
     width: 100%;
-    background-color: rgba(53, 36, 106, 0.55); 
+    background-color: rgba(53, 36, 106, 0.55);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     border-bottom: 3px solid rgba(53, 36, 106, 0.55);
@@ -132,7 +133,7 @@ body.portfolio-open {
     text-decoration: underline;
 }
 
-/* 3 вертикальных превью рисунка под иконкой */
+/* 3 квадратных превью рисунка под иконкой */
 .user-previews {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -143,7 +144,7 @@ body.portfolio-open {
 }
 
 .user-preview-item {
-    aspect-ratio: 1 / 1;  
+    aspect-ratio: 1 / 1;
     border: 2px solid #111;
     overflow: hidden;
     cursor: pointer;
@@ -168,7 +169,8 @@ body.portfolio-open {
     width: 100%;
     max-width: 520px;
     border: 3px solid #111;
-    background-color: rgba(255, 255, 255, 0.55); /* полупрозрачный белый */
+    background-color: rgba(255, 255, 255, 0.55);
+    /* полупрозрачный белый */
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     padding: 25px 30px;
@@ -222,6 +224,40 @@ body.portfolio-open {
     justify-content: space-between;
     gap: 20px;
     flex-shrink: 0;
+}
+
+/* == Индивидуальный фон и полупрозрачная шапка для 5-го пользователя == */
+.portfolio-screen.custom-bg {
+    background: transparent;
+    overflow: hidden;
+}
+
+.portfolio-screen.custom-bg::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background-image: var(--portfolio-bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(15px);
+    opacity: 0.4;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.portfolio-screen.custom-bg .portfolio-header,
+.portfolio-screen.custom-bg .portfolio-body {
+    position: relative;
+    z-index: 1;
+}
+
+/* Полупрозрачная верхняя панель; текст и иконки остаются непрозрачными */
+.portfolio-screen.custom-bg .portfolio-header {
+    background-color: rgba(204, 204, 204, 0.35);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 3px solid rgba(17, 17, 17, 0.35);
 }
 
 .back-button {
