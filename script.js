@@ -3,6 +3,7 @@ const usersData = {
     user1: {
         name: 'Adaman',
         avatar: 'images/icons/Creator_1.jpg',
+        background: '#d9e8ff',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -15,30 +16,12 @@ const usersData = {
             { label: 'Tumblr', url: 'https://www.tumblr.com/adamanka', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/adaman1/300/300', full: 'https://picsum.photos/seed/adaman1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/adaman2/300/300', full: 'https://picsum.photos/seed/adaman2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/adaman3/300/300', full: 'https://picsum.photos/seed/adaman3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/adaman4/300/300', full: 'https://picsum.photos/seed/adaman4/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/adaman5/300/300', full: 'https://picsum.photos/seed/adaman5/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/adaman6/300/300', full: 'https://picsum.photos/seed/adaman6/1200/1200' }
         ]
     },
     user2: {
@@ -55,26 +38,11 @@ const usersData = {
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/artist2_1/300/300', full: 'https://picsum.photos/seed/artist2_1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/artist2_2/300/300', full: 'https://picsum.photos/seed/artist2_2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/artist2_3/300/300', full: 'https://picsum.photos/seed/artist2_3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/artist2_4/300/300', full: 'https://picsum.photos/seed/artist2_4/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/artist2_5/300/300', full: 'https://picsum.photos/seed/artist2_5/1200/1200' }
         ]
     },
     user3: {
@@ -91,26 +59,11 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/void1/300/300', full: 'https://picsum.photos/seed/void1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/void2/300/300', full: 'https://picsum.photos/seed/void2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/void3/300/300', full: 'https://picsum.photos/seed/void3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/void4/300/300', full: 'https://picsum.photos/seed/void4/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/void5/300/300', full: 'https://picsum.photos/seed/void5/1200/1200' }
         ]
     },
     user4: {
@@ -127,26 +80,12 @@ const usersData = {
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/m4wer1/300/300', full: 'https://picsum.photos/seed/m4wer1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/m4wer2/300/300', full: 'https://picsum.photos/seed/m4wer2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/m4wer3/300/300', full: 'https://picsum.photos/seed/m4wer3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/m4wer4/300/300', full: 'https://picsum.photos/seed/m4wer4/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/m4wer5/300/300', full: 'https://picsum.photos/seed/m4wer5/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/m4wer6/300/300', full: 'https://picsum.photos/seed/m4wer6/1200/1200' }
         ]
     },
     user5: {
@@ -167,23 +106,23 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
+                full: 'images/art/full/Creator_5_art_1.jpg' // укажите свой путь к полноразмерной версии
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
-                full: 'images/art/full/Creator_5_art_2full.jpg'
+                full: 'images/art/full/Creator_5_art_2.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
-                full: 'images/art/full/Creator_5_art_3full.jpg'
+                full: 'images/art/full/Creator_5_art_3.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
-                full: 'images/art/full/Creator_5_art_4full.jpg'
+                full: 'images/art/full/Creator_5_art_4.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
-                full: 'images/art/full/Creator_5_art_5full.jpg'
+                full: 'images/art/full/Creator_5_art_5.jpg'
             }
         ]
     },
@@ -201,26 +140,11 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/lunaart1/300/300', full: 'https://picsum.photos/seed/lunaart1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/lunaart2/300/300', full: 'https://picsum.photos/seed/lunaart2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/lunaart3/300/300', full: 'https://picsum.photos/seed/lunaart3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/lunaart4/300/300', full: 'https://picsum.photos/seed/lunaart4/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/lunaart5/300/300', full: 'https://picsum.photos/seed/lunaart5/1200/1200' }
         ]
     },
     user7: {
@@ -237,32 +161,15 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg' 
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
-            }
+            { thumb: 'https://picsum.photos/seed/kaiman1/300/300', full: 'https://picsum.photos/seed/kaiman1/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/kaiman2/300/300', full: 'https://picsum.photos/seed/kaiman2/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/kaiman3/300/300', full: 'https://picsum.photos/seed/kaiman3/1200/1200' },
+            { thumb: 'https://picsum.photos/seed/kaiman4/300/300', full: 'https://picsum.photos/seed/kaiman4/1200/1200' }
         ]
     },
     user8: {
         name: 'Shiro_Neko',
         avatar: 'images/icons/Creator_8.jpg',
-        background: 'images/backgrounds/Creator_8_background.png',
         previews: [
             'images/art/mini/Creator_8_art_1mini.jpg',
             'images/art/mini/Creator_8_art_2mini.jpg',
@@ -277,15 +184,15 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_8_art_1mini.jpg',
-                full: 'images/art/full/Creator_8_art_1full.jpg'
+                full: 'images/art/full/Creator_8_art_1.jpg' // при необходимости укажите свои пути
             },
             {
                 thumb: 'images/art/mini/Creator_8_art_2mini.jpg',
-                full: 'images/art/full/Creator_8_art_2full.jpg'
+                full: 'images/art/full/Creator_8_art_2.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_8_art_3mini.jpg',
-                full: 'images/art/full/Creator_8_art_3full.jpg'
+                full: 'images/art/full/Creator_8_art_3.jpg'
             }
         ]
     }
@@ -333,6 +240,17 @@ function attachAvatarFallback(img, seed) {
     });
 }
 
+// Приведение работы к объекту { thumb, full }
+function normalizeWork(work) {
+    if (typeof work === 'string') {
+        return { thumb: work, full: work };
+    }
+    return {
+        thumb: work.thumb || work.full || '',
+        full: work.full || work.thumb || ''
+    };
+}
+
 // Отрисовка главного экрана с превью (по 3 картинки под аватаром)
 function renderUsers() {
     usersGrid.innerHTML = '';
@@ -367,13 +285,13 @@ function renderUsers() {
 
         const previewList = (user.previews && user.previews.length)
             ? user.previews
-            : user.works.slice(0, 3);
+            : (user.works || []).map(w => normalizeWork(w).thumb).slice(0, 3);
 
         previewList.slice(0, 3).forEach((previewUrl, idx) => {
             const previewItem = document.createElement('div');
             previewItem.className = 'user-preview-item';
             previewItem.title = `${user.name} — рисунок ${idx + 1}`;
-            previewItem.innerHTML = `<img src="${previewUrl}" alt="Превью ${idx + 1}">`;
+            previewItem.innerHTML = `<img src="${previewUrl}" alt="Превью ${idx + 1}" loading="lazy" decoding="async">`;
             previewItem.addEventListener('click', () => openPortfolio(userId));
             previewsDiv.appendChild(previewItem);
         });
@@ -383,6 +301,17 @@ function renderUsers() {
         card.appendChild(previewsDiv);
         usersGrid.appendChild(card);
     });
+}
+
+// Проверка: строка является цветом, а не путём к файлу
+function isColorValue(value) {
+    if (typeof value !== 'string') return false;
+    const v = value.trim();
+    return (
+        /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(v) ||
+        /^rgba?\(/i.test(v) ||
+        /^hsla?\(/i.test(v)
+    );
 }
 
 // Открытие страницы пользователя
@@ -421,20 +350,20 @@ function openPortfolio(userId) {
         socialLinks.appendChild(btn);
     });
 
-    // Сохраняем список работ для листания в модальном окне
-    activeWorks = user.works || [];
+    // Нормализуем работы: каждая становится объектом { thumb, full }
+    activeWorks = (user.works || []).map(normalizeWork);
     activeWorkIndex = 0;
     activeUserName = user.name;
 
-    // Галерея рисунков
+    // Галерея рисунков (используем только thumb-версии)
     portfolioGallery.innerHTML = '';
-    activeWorks.forEach((workUrl, index) => {
+    activeWorks.forEach((work, index) => {
         const item = document.createElement('div');
         item.className = 'portfolio-item';
         item.setAttribute('role', 'button');
         item.setAttribute('tabindex', '0');
         item.title = `${user.name} — Рисунок ${index + 1}`;
-        item.innerHTML = `<img src="${workUrl}" alt="Картинка ${index + 1}">`;
+        item.innerHTML = `<img src="${work.thumb}" alt="Картинка ${index + 1}" loading="lazy" decoding="async">`;
 
         item.addEventListener('click', () => {
             openImageModal(index);
@@ -456,17 +385,11 @@ function openPortfolio(userId) {
     // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
 
-    // Индивидуальный фон (картинка или цвет)
-    const isColor = (value) =>
-        typeof value === 'string' &&
-        (/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(value.trim()) ||
-         /^rgba?\(/i.test(value.trim()) ||
-         /^hsla?\(/i.test(value.trim()));
-
+    // Индивидуальный фон: картинка или цвет
     if (user.background) {
         portfolioScreen.classList.add('custom-bg');
 
-        if (isColor(user.background)) {
+        if (isColorValue(user.background)) {
             portfolioScreen.classList.remove('bg-image');
             portfolioScreen.classList.add('bg-color');
             portfolioScreen.style.setProperty('--portfolio-bg-color', user.background);
@@ -498,11 +421,20 @@ backButton.addEventListener('click', () => {
     document.body.classList.remove('portfolio-open');
 });
 
-// Обновление изображения в модальном окне
+// Обновление изображения в модальном окне (используем full-версию)
 function renderModalImage() {
     if (!activeWorks.length) return;
-    const workUrl = activeWorks[activeWorkIndex];
-    modalImage.src = workUrl;
+    const current = activeWorks[activeWorkIndex];
+    const fullUrl = current.full || current.thumb;
+
+    modalImage.onerror = function () {
+        // Если полноразмерная не загрузилась — показать хотя бы миниатюру
+        if (current.thumb && modalImage.src !== current.thumb) {
+            modalImage.src = current.thumb;
+        }
+    };
+    modalImage.src = fullUrl;
+
     modalCaption.textContent = `${activeUserName} — Рисунок ${activeWorkIndex + 1} из ${activeWorks.length}`;
 
     const showNav = activeWorks.length > 1;
