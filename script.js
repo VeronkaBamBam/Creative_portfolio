@@ -16,12 +16,26 @@ const usersData = {
             { label: 'Tumblr', url: 'https://www.tumblr.com/adamanka', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/adaman1/300/300', full: 'https://picsum.photos/seed/adaman1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/adaman2/300/300', full: 'https://picsum.photos/seed/adaman2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/adaman3/300/300', full: 'https://picsum.photos/seed/adaman3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/adaman4/300/300', full: 'https://picsum.photos/seed/adaman4/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/adaman5/300/300', full: 'https://picsum.photos/seed/adaman5/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/adaman6/300/300', full: 'https://picsum.photos/seed/adaman6/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
+                full: 'images/art/full/Creator_5_art_2full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user2: {
@@ -38,11 +52,26 @@ const usersData = {
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/artist2_1/300/300', full: 'https://picsum.photos/seed/artist2_1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/artist2_2/300/300', full: 'https://picsum.photos/seed/artist2_2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/artist2_3/300/300', full: 'https://picsum.photos/seed/artist2_3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/artist2_4/300/300', full: 'https://picsum.photos/seed/artist2_4/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/artist2_5/300/300', full: 'https://picsum.photos/seed/artist2_5/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
+                full: 'images/art/full/Creator_5_art_2full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user3: {
@@ -59,11 +88,26 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/void1/300/300', full: 'https://picsum.photos/seed/void1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/void2/300/300', full: 'https://picsum.photos/seed/void2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/void3/300/300', full: 'https://picsum.photos/seed/void3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/void4/300/300', full: 'https://picsum.photos/seed/void4/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/void5/300/300', full: 'https://picsum.photos/seed/void5/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
+                full: 'images/art/full/Creator_5_art_2full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user4: {
@@ -80,12 +124,26 @@ const usersData = {
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/m4wer1/300/300', full: 'https://picsum.photos/seed/m4wer1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/m4wer2/300/300', full: 'https://picsum.photos/seed/m4wer2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/m4wer3/300/300', full: 'https://picsum.photos/seed/m4wer3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/m4wer4/300/300', full: 'https://picsum.photos/seed/m4wer4/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/m4wer5/300/300', full: 'https://picsum.photos/seed/m4wer5/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/m4wer6/300/300', full: 'https://picsum.photos/seed/m4wer6/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
+                full: 'images/art/full/Creator_5_art_2full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user5: {
@@ -140,11 +198,26 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/lunaart1/300/300', full: 'https://picsum.photos/seed/lunaart1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/lunaart2/300/300', full: 'https://picsum.photos/seed/lunaart2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/lunaart3/300/300', full: 'https://picsum.photos/seed/lunaart3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/lunaart4/300/300', full: 'https://picsum.photos/seed/lunaart4/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/lunaart5/300/300', full: 'https://picsum.photos/seed/lunaart5/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
+                full: 'images/art/full/Creator_5_art_2full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user7: {
@@ -161,10 +234,22 @@ const usersData = {
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
-            { thumb: 'https://picsum.photos/seed/kaiman1/300/300', full: 'https://picsum.photos/seed/kaiman1/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/kaiman2/300/300', full: 'https://picsum.photos/seed/kaiman2/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/kaiman3/300/300', full: 'https://picsum.photos/seed/kaiman3/1200/1200' },
-            { thumb: 'https://picsum.photos/seed/kaiman4/300/300', full: 'https://picsum.photos/seed/kaiman4/1200/1200' }
+            {
+                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
+                full: 'images/art/full/Creator_5_art_1full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
+                full: 'images/art/full/Creator_5_art_3full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
+                full: 'images/art/full/Creator_5_art_4full.jpg'
+            },
+            {
+                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
+                full: 'images/art/full/Creator_5_art_5full.jpg'
+            }
         ]
     },
     user8: {
@@ -185,15 +270,15 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_8_art_1mini.jpg',
-                full: 'images/art/full/Creator_8_art_1.jpg'
+                full: 'images/art/full/Creator_8_art_1full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_8_art_2mini.jpg',
-                full: 'images/art/full/Creator_8_art_2.jpg'
+                full: 'images/art/full/Creator_8_art_2full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_8_art_3mini.jpg',
-                full: 'images/art/full/Creator_8_art_3.jpg'
+                full: 'images/art/full/Creator_8_art_3full.jpg'
             }
         ]
     }
