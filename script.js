@@ -11,7 +11,7 @@ const usersData = {
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' },
-            { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' },
+            { label: 'TG', url: 'https://t.me/adamanhalupa', icon: 'images/icons/tg_icon.jpg' },
             { label: 'Tumblr', url: '', icon: 'images/icons/tm_icon.jpg' }
         ],
         works: [
