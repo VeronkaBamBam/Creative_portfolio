@@ -42,7 +42,6 @@ body.portfolio-open {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-color: #ffffff;
-    /* запасной цвет, если картинка не загрузится */
 }
 
 /* Верхняя полупрозрачная панель */
@@ -63,7 +62,6 @@ body.portfolio-open {
 }
 
 .users-header h1 {
-    /* Текст полностью непрозрачный */
     opacity: 1;
     color: #ffffff;
     font-size: 2.5rem;
@@ -170,7 +168,6 @@ body.portfolio-open {
     max-width: 520px;
     border: 3px solid #111;
     background-color: rgba(255, 255, 255, 0.55);
-    /* полупрозрачный белый */
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     padding: 25px 30px;
@@ -224,6 +221,40 @@ body.portfolio-open {
     justify-content: space-between;
     gap: 20px;
     flex-shrink: 0;
+}
+
+/* == Индивидуальный фон и полупрозрачная шапка для 5-го пользователя == */
+.portfolio-screen.custom-bg {
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.portfolio-screen.custom-bg::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    background-image: var(--portfolio-bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(2px);   /* размытость 10% (лёгкое размытие) */
+    opacity: 0.1;        /* прозрачность 10% */
+    z-index: 0;
+    pointer-events: none;
+}
+
+.portfolio-screen.custom-bg .portfolio-header,
+.portfolio-screen.custom-bg .portfolio-body {
+    position: relative;
+    z-index: 1;
+}
+
+/* Полупрозрачная верхняя панель; текст и иконки остаются непрозрачными */
+.portfolio-screen.custom-bg .portfolio-header {
+    background-color: rgba(204, 204, 204, 0.35);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 3px solid rgba(17, 17, 17, 0.35);
 }
 
 .back-button {
@@ -306,7 +337,6 @@ body.portfolio-open {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
-/* Картинка внутри круглой иконки соцсети */
 .social-btn img {
     width: 100%;
     height: 100%;
@@ -339,7 +369,7 @@ body.portfolio-open {
 .portfolio-item {
     aspect-ratio: 1 / 1;
     border: 3px solid #111;
-    border-radius: 20px; /* скруглённые углы работы */
+    border-radius: 20px;
     overflow: hidden;
     cursor: pointer;
     background: #f9f9f9;
@@ -356,13 +386,13 @@ body.portfolio-open {
     height: 100%;
     object-fit: cover;
     display: block;
-    border-radius: inherit; /* картинка обрезается по скруглению */
+    border-radius: inherit;
 }
 
 /* Окошко "Информация от художника" справа */
 .artist-info {
     border: 3px solid #111;
-    border-radius: 20px; /* скруглённые углы окошка Info */
+    border-radius: 20px;
     padding: 25px;
     overflow-y: auto;
     background: #fafafa;
