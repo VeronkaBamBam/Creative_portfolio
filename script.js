@@ -90,6 +90,7 @@ const usersData = {
     user5: {
         name: 'DeersphereStudios',
         avatar: 'images/icons/Creator_5.jpg',
+        background: 'images/backgrounds/Creator_5_background.png',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -316,6 +317,15 @@ function openPortfolio(userId) {
 
     // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
+
+    // Индивидуальный фон для конкретного пользователя
+    if (user.background) {
+        portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
+        portfolioScreen.classList.add('custom-bg');
+    } else {
+        portfolioScreen.classList.remove('custom-bg');
+        portfolioScreen.style.removeProperty('--portfolio-bg');
+    }
 
     // Переход на экран портфолио
     document.body.classList.add('portfolio-open');
