@@ -44,16 +44,16 @@ body.portfolio-open {
     background-color: #ffffff; /* запасной цвет, если картинка не загрузится */
 }
 
-/* Верхняя полупрозрачная панель в стиле */
+/* Верхняя полупрозрачная панель */
 .users-header {
     position: sticky;
     top: 0;
     z-index: 50;
     width: 100%;
-    background-color: rgba(204, 204, 204, 0.55);
+    background-color: rgba(0, 0, 139, 0.55);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    border-bottom: 3px solid rgba(17, 17, 17, 0.55);
+    border-bottom: 3px solid rgba(0, 0, 139, 0.8);
     padding: 18px 30px;
     display: flex;
     align-items: center;
