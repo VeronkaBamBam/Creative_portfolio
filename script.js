@@ -2,7 +2,7 @@
 const usersData = {
     user1: {
         name: 'Adaman',
-        avatar: 'images/Creator_1.jpg',
+        avatar: 'images/icons/Creator_1.jpg',
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -20,7 +20,7 @@ const usersData = {
     },
     user2: {
         name: 'Художник 2',
-        avatar: 'images/Creator_2.jpg',
+        avatar: 'images/icons/Creator_2.jpg',
         info: 'Тёмная эстетика, мистика и контрастные цвета.\n\nРисую иллюстрации к авторским историям и комиксам. Открыт(а) к заказам.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -36,7 +36,7 @@ const usersData = {
     },
     user3: {
         name: 'Void',
-        avatar: 'images/Creator_3.jpg',
+        avatar: 'images/icons/Creator_3.jpg',
         info: 'Персонажи с загадочным взглядом и светлыми волосами.\n\nВ свободное время экспериментирую с цветом и светом.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -52,7 +52,7 @@ const usersData = {
     },
     user4: {
         name: 'M4wer',
-        avatar: 'images/Creator_4.jpg',
+        avatar: 'images/icons/Creator_4.jpg',
         info: 'Динамичные скетчи, красные акценты и характерные персонажи.\n\nРаботы регулярно обновляются.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -91,7 +91,7 @@ const usersData = {
     },
     user6: {
         name: 'LunaArt',
-        avatar: 'images/Creator_6.jpg',
+        avatar: 'images/icons/Creator_6.jpg',
         info: 'Нежные акварельные иллюстрации, звёзды и ночное небо.\n\nРисую обложки, постеры и открытки.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -107,7 +107,7 @@ const usersData = {
     },
     user7: {
         name: 'Kaiman',
-        avatar: 'images/Creator_7.jpg',
+        avatar: 'images/icons/Creator_7.jpg',
         info: 'Мрачный стиль, монстры и персонажи в духе тёмного фэнтези.\n\nЛюблю детализацию и работу с тенями.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
@@ -122,7 +122,7 @@ const usersData = {
     },
     user8: {
         name: 'Shiro_Neko',
-        avatar: 'images/Creator_8.jpg',
+        avatar: 'images/icons/Creator_8.jpg',
         info: 'Милые чиби, коты и пастельные цвета.\n\nДелаю стикерпаки и аватарки на заказ.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
