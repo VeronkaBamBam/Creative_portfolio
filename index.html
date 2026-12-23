@@ -65,7 +65,13 @@
     <!-- Модальное окно для детального просмотра рисунка -->
     <div class="modal" id="imageModal">
         <span class="close" id="closeModal">&times;</span>
-        <img class="modal-content" id="modalImage" alt="Просмотр рисунка">
+
+        <div class="modal-viewer">
+            <button class="modal-nav prev" id="prevImage" type="button" aria-label="Предыдущая работа">&#10094;</button>
+            <img class="modal-content" id="modalImage" alt="Просмотр рисунка">
+            <button class="modal-nav next" id="nextImage" type="button" aria-label="Следующая работа">&#10095;</button>
+        </div>
+
         <div class="modal-caption" id="modalCaption"></div>
     </div>
 
