@@ -3,7 +3,7 @@ const usersData = {
     user1: {
         name: 'Adaman',
         avatar: 'images/icons/Creator_1.jpg',
-        background: '#d9e8ff',
+        background: 'images/backgrounds/Creator_1_background.png',
         previews: [
             'images/art/mini/Creator_1_art_1mini.jpg',
             'images/art/mini/Creator_1_art_2mini.jpg',
