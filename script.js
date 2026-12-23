@@ -189,7 +189,14 @@ const imageModal = document.getElementById('imageModal');
 const modalImage = document.getElementById('modalImage');
 const modalCaption = document.getElementById('modalCaption');
 const closeModal = document.getElementById('closeModal');
+const prevImage = document.getElementById('prevImage');
+const nextImage = document.getElementById('nextImage');
 const toast = document.getElementById('toast');
+
+// Состояние просмотра работ в модальном окне
+let activeWorks = [];
+let activeWorkIndex = 0;
+let activeUserName = '';
 
 // Всплывающее сообщение
 let toastTimeout = null;
@@ -298,15 +305,30 @@ function openPortfolio(userId) {
         socialLinks.appendChild(btn);
     });
 
+    // Сохраняем список работ текущего автора для листания в модальном окне
+    activeWorks = user.works || [];
+    activeWorkIndex = 0;
+    activeUserName = user.name;
+
     // Галерея рисунков
     portfolioGallery.innerHTML = '';
-    user.works.forEach((workUrl, index) => {
+    activeWorks.forEach((workUrl, index) => {
         const item = document.createElement('div');
         item.className = 'portfolio-item';
+        item.setAttribute('role', 'button');
+        item.setAttribute('tabindex', '0');
+        item.title = `${user.name} — Рисунок ${index + 1}`;
         item.innerHTML = `<img src="${workUrl}" alt="Картинка ${index + 1}">`;
 
         item.addEventListener('click', () => {
-            openImageModal(workUrl, `${user.name} — Рисунок ${index + 1}`);
+            openImageModal(index);
+        });
+
+        item.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openImageModal(index);
+            }
         });
 
         portfolioGallery.appendChild(item);
@@ -342,13 +364,49 @@ backButton.addEventListener('click', () => {
     document.body.classList.remove('portfolio-open');
 });
 
-// Модальное окно для детального просмотра рисунка
-function openImageModal(src, caption) {
-    modalImage.src = src;
-    modalCaption.textContent = caption;
+// Обновление изображения в модальном окне по индексу
+function renderModalImage() {
+    if (!activeWorks.length) return;
+    const workUrl = activeWorks[activeWorkIndex];
+    modalImage.src = workUrl;
+    modalCaption.textContent = `${activeUserName} — Рисунок ${activeWorkIndex + 1} из ${activeWorks.length}`;
+
+    const showNav = activeWorks.length > 1;
+    prevImage.style.display = showNav ? 'flex' : 'none';
+    nextImage.style.display = showNav ? 'flex' : 'none';
+}
+
+// Открытие модального окна с работой по индексу
+function openImageModal(index) {
+    if (!activeWorks.length) return;
+    activeWorkIndex = ((index % activeWorks.length) + activeWorks.length) % activeWorks.length;
+    renderModalImage();
     imageModal.classList.add('active');
     document.body.classList.add('modal-open');
 }
+
+// Листание вперёд / назад
+function showPrevImage() {
+    if (activeWorks.length <= 1) return;
+    activeWorkIndex = (activeWorkIndex - 1 + activeWorks.length) % activeWorks.length;
+    renderModalImage();
+}
+
+function showNextImage() {
+    if (activeWorks.length <= 1) return;
+    activeWorkIndex = (activeWorkIndex + 1) % activeWorks.length;
+    renderModalImage();
+}
+
+prevImage.addEventListener('click', (e) => {
+    e.stopPropagation();
+    showPrevImage();
+});
+
+nextImage.addEventListener('click', (e) => {
+    e.stopPropagation();
+    showNextImage();
+});
 
 function closeImageModal() {
     imageModal.classList.remove('active');
@@ -366,8 +424,27 @@ imageModal.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
         closeImageModal();
+    } else if (imageModal.classList.contains('active')) {
+        if (e.key === 'ArrowLeft') showPrevImage();
+        if (e.key === 'ArrowRight') showNextImage();
     }
 });
+
+// Свайпы на мобильных
+let touchStartX = 0;
+imageModal.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+
+imageModal.addEventListener('touchend', (e) => {
+    if (!imageModal.classList.contains('active') || activeWorks.length <= 1) return;
+    const touchEndX = e.changedTouches[0].screenX;
+    const diff = touchStartX - touchEndX;
+    if (Math.abs(diff) > 50) {
+        if (diff > 0) showNextImage();
+        else showPrevImage();
+    }
+}, { passive: true });
 
 // Запуск при загрузке
 renderUsers();
