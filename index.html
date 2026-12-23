@@ -78,6 +78,17 @@
     <!-- Всплывающее уведомление -->
     <div class="toast" id="toast"></div>
 
+        <!-- Фоновая музыка -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="sound/I Heard Your Voice Again [ VOL 2 - PRESSURE GAME OST ]_128k.m4a" type="audio/mp4">
+    </audio>
+
+    <!-- Панель громкости (слева сверху) -->
+    <div class="volume-control" id="volumeControl">
+        <button class="volume-btn" id="volumeBtn" type="button" aria-label="Включить или выключить музыку">🔊</button>
+        <input class="volume-slider" id="volumeSlider" type="range" min="0" max="100" value="30" aria-label="Громкость фоновой музыки">
+    </div>
+
     <script src="script.js"></script>
 </body>
 
