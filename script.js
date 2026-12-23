@@ -338,13 +338,31 @@ function openPortfolio(userId) {
     // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
 
-    // Индивидуальный фон для 5-го пользователя
+    // Индивидуальный фон (картинка или цвет)
+    const isColor = (value) =>
+        typeof value === 'string' &&
+        (/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(value.trim()) ||
+         /^rgba?\(/i.test(value.trim()) ||
+         /^hsla?\(/i.test(value.trim()));
+
     if (user.background) {
-        portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
         portfolioScreen.classList.add('custom-bg');
+
+        if (isColor(user.background)) {
+            portfolioScreen.classList.remove('bg-image');
+            portfolioScreen.classList.add('bg-color');
+            portfolioScreen.style.setProperty('--portfolio-bg-color', user.background);
+            portfolioScreen.style.removeProperty('--portfolio-bg');
+        } else {
+            portfolioScreen.classList.remove('bg-color');
+            portfolioScreen.classList.add('bg-image');
+            portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
+            portfolioScreen.style.removeProperty('--portfolio-bg-color');
+        }
     } else {
-        portfolioScreen.classList.remove('custom-bg');
+        portfolioScreen.classList.remove('custom-bg', 'bg-image', 'bg-color');
         portfolioScreen.style.removeProperty('--portfolio-bg');
+        portfolioScreen.style.removeProperty('--portfolio-bg-color');
     }
 
     // Переход на экран портфолио
