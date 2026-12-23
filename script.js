@@ -5,9 +5,9 @@ const usersData = {
         avatar: 'images/icons/Creator_1.jpg',
         background: '#d9e8ff',
         previews: [
-            'images/art/mini/Creator_5_art_1mini.jpg',
-            'images/art/mini/Creator_5_art_2mini.jpg',
-            'images/art/mini/Creator_5_art_3mini.jpg'
+            'images/art/mini/Creator_1_art_1mini.jpg',
+            'images/art/mini/Creator_1_art_2mini.jpg',
+            'images/art/mini/Creator_1_art_3mini.jpg'
         ],
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
@@ -17,24 +17,16 @@ const usersData = {
         ],
         works: [
             {
-                thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1full.jpg'
+                thumb: 'images/art/mini/Creator_1_art_1mini.jpg',
+                full: 'images/art/full/Creator_1_art_1full.jpg'
             },
             {
-                thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
-                full: 'images/art/full/Creator_5_art_2full.jpg'
+                thumb: 'images/art/mini/Creator_1_art_2mini.jpg',
+                full: 'images/art/full/Creator_1_art_2full.jpg'
             },
             {
-                thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
-                full: 'images/art/full/Creator_5_art_3full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
-                full: 'images/art/full/Creator_5_art_4full.jpg'
-            },
-            {
-                thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
-                full: 'images/art/full/Creator_5_art_5full.jpg'
+                thumb: 'images/art/mini/Creator_1_art_3mini.jpg',
+                full: 'images/art/full/Creator_1_art_3full.jpg'
             }
         ]
     },
