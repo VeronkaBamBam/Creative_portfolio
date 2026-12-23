@@ -216,7 +216,7 @@ body.portfolio-open {
 .portfolio-header {
     background-color: #cccccc;
     border-bottom: 3px solid #111;
-    padding: 12px 30px;
+    padding: 12px 30px 12px 220px; /* слева место под панель громкости */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -572,6 +572,85 @@ body.portfolio-open {
     transform: translateX(-50%) translateY(0);
 }
 
+/* == ПАНЕЛЬ ГРОМКОСТИ ФОНОВОЙ МУЗЫКИ == */
+.volume-control {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 1500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background-color: rgba(53, 36, 106, 0.55);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    user-select: none;
+}
+
+.volume-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    line-height: 1;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.15s ease;
+}
+
+.volume-btn:hover {
+    transform: scale(1.15);
+}
+
+.volume-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 110px;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #35246a;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.15);
+}
+
+.volume-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #35246a;
+    cursor: pointer;
+}
+
+.volume-slider::-moz-range-track {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 3px;
+}
+
 /* == АДАПТИВНОСТЬ == */
 @media (max-width: 900px) {
     .users-grid {
@@ -606,7 +685,7 @@ body.portfolio-open {
 
     .portfolio-header {
         flex-wrap: wrap;
-        padding: 12px 15px;
+        padding: 12px 15px 12px 190px;
     }
 
     .current-user {
@@ -614,6 +693,10 @@ body.portfolio-open {
         width: 100%;
         justify-content: center;
         margin-top: 5px;
+    }
+
+    .volume-slider {
+        width: 80px;
     }
 }
 
@@ -639,6 +722,11 @@ body.portfolio-open {
     .contact-box {
         margin-top: 55px;
         padding: 20px;
+    }
+
+    .contact-text,
+    .contact-email {
+        font-size: 0.95rem;
     }
 
     .portfolio-gallery {
@@ -669,5 +757,24 @@ body.portfolio-open {
         top: 12px;
         right: 20px;
         font-size: 38px;
+    }
+
+    .volume-control {
+        top: 10px;
+        left: 10px;
+        padding: 6px 10px;
+        gap: 6px;
+    }
+
+    .volume-btn {
+        font-size: 1.1rem;
+    }
+
+    .volume-slider {
+        width: 70px;
+    }
+
+    .portfolio-header {
+        padding-left: 150px;
     }
 }
