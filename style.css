@@ -168,7 +168,9 @@ body.portfolio-open {
     width: 100%;
     max-width: 520px;
     border: 3px solid #111;
-    background: #fafafa;
+    background-color: rgba(255, 255, 255, 0.55); /* полупрозрачный белый */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     padding: 25px 30px;
     text-align: center;
     display: flex;
