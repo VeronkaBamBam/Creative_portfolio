@@ -1,4 +1,4 @@
-// Данные 8 пользователей, их аватары, превью, соцсети и информация
+// Данные пользователей, их аватары, превью, соцсети и информация
 const usersData = {
     user1: {
         name: 'Adaman',
@@ -334,7 +334,7 @@ function normalizeWork(work) {
     };
 }
 
-// Отрисовка главного экрана с превью
+// Отрисовка главного экрана
 function renderUsers() {
     usersGrid.innerHTML = '';
 
@@ -640,7 +640,7 @@ tryStartMusic();
 // Запуск по первому клику / нажатию клавиши / касанию, если автозапуск не сработал
 function firstInteractionPlay() {
     if (bgMusic.paused) {
-        bgMusic.play().catch(() => {});
+        bgMusic.play().catch(() => { });
     }
     document.removeEventListener('click', firstInteractionPlay);
     document.removeEventListener('keydown', firstInteractionPlay);
@@ -670,9 +670,9 @@ volumeBtn.addEventListener('click', () => {
         bgMusic.muted = true;
     }
     if (bgMusic.paused) {
-        bgMusic.play().catch(() => {});
+        bgMusic.play().catch(() => { });
     }
     updateVolumeIcon();
 });
 
-updateVolumeIcon();
+updateVolumeIcon(); 
