@@ -605,3 +605,74 @@ imageModal.addEventListener('touchend', (e) => {
 
 // Запуск при загрузке
 renderUsers();
+
+
+// === Фоновая музыка ===
+const bgMusic = document.getElementById('bgMusic');
+const volumeSlider = document.getElementById('volumeSlider');
+const volumeBtn = document.getElementById('volumeBtn');
+
+const DEFAULT_VOLUME = 0.3; // 30% с самого начала
+let lastVolume = DEFAULT_VOLUME;
+
+bgMusic.volume = DEFAULT_VOLUME;
+volumeSlider.value = 30;
+
+function updateVolumeIcon() {
+    const v = bgMusic.volume;
+    if (bgMusic.muted || v === 0) {
+        volumeBtn.textContent = '🔇';
+    } else if (v < 0.5) {
+        volumeBtn.textContent = '🔈';
+    } else {
+        volumeBtn.textContent = '🔊';
+    }
+}
+
+// Пытаемся запустить сразу при загрузке
+function tryStartMusic() {
+    bgMusic.play().catch(() => {
+        // Автовоспроизведение заблокировано браузером — запустим по первому действию пользователя
+    });
+}
+tryStartMusic();
+
+// Запуск по первому клику / нажатию клавиши / касанию, если автозапуск не сработал
+function firstInteractionPlay() {
+    if (bgMusic.paused) {
+        bgMusic.play().catch(() => {});
+    }
+    document.removeEventListener('click', firstInteractionPlay);
+    document.removeEventListener('keydown', firstInteractionPlay);
+    document.removeEventListener('touchstart', firstInteractionPlay);
+}
+document.addEventListener('click', firstInteractionPlay);
+document.addEventListener('keydown', firstInteractionPlay);
+document.addEventListener('touchstart', firstInteractionPlay, { passive: true });
+
+// Ползунок громкости
+volumeSlider.addEventListener('input', () => {
+    const v = Number(volumeSlider.value) / 100;
+    bgMusic.volume = v;
+    bgMusic.muted = false;
+    if (v > 0) lastVolume = v;
+    updateVolumeIcon();
+});
+
+// Кнопка mute / unmute
+volumeBtn.addEventListener('click', () => {
+    if (bgMusic.muted || bgMusic.volume === 0) {
+        bgMusic.muted = false;
+        bgMusic.volume = lastVolume || DEFAULT_VOLUME;
+        volumeSlider.value = Math.round(bgMusic.volume * 100);
+    } else {
+        lastVolume = bgMusic.volume;
+        bgMusic.muted = true;
+    }
+    if (bgMusic.paused) {
+        bgMusic.play().catch(() => {});
+    }
+    updateVolumeIcon();
+});
+
+updateVolumeIcon();
