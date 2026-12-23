@@ -3,6 +3,11 @@ const usersData = {
     user1: {
         name: 'Adaman',
         avatar: 'images/icons/Creator_1.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' },
@@ -21,6 +26,11 @@ const usersData = {
     user2: {
         name: 'Художник 2',
         avatar: 'images/icons/Creator_2.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Тёмная эстетика, мистика и контрастные цвета.\n\nРисую иллюстрации к авторским историям и комиксам. Открыт(а) к заказам.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' },
@@ -37,6 +47,11 @@ const usersData = {
     user3: {
         name: 'Void',
         avatar: 'images/icons/Creator_3.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Персонажи с загадочным взглядом и светлыми волосами.\n\nВ свободное время экспериментирую с цветом и светом.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' },
@@ -53,6 +68,11 @@ const usersData = {
     user4: {
         name: 'M4wer',
         avatar: 'images/icons/Creator_4.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Динамичные скетчи, красные акценты и характерные персонажи.\n\nРаботы регулярно обновляются.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' },
@@ -92,6 +112,11 @@ const usersData = {
     user6: {
         name: 'LunaArt',
         avatar: 'images/icons/Creator_6.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Нежные акварельные иллюстрации, звёзды и ночное небо.\n\nРисую обложки, постеры и открытки.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' },
@@ -108,6 +133,11 @@ const usersData = {
     user7: {
         name: 'Kaiman',
         avatar: 'images/icons/Creator_7.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Мрачный стиль, монстры и персонажи в духе тёмного фэнтези.\n\nЛюблю детализацию и работу с тенями.',
         socials: [
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' },
@@ -123,6 +153,11 @@ const usersData = {
     user8: {
         name: 'Shiro_Neko',
         avatar: 'images/icons/Creator_8.jpg',
+        previews: [
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
+        ],
         info: 'Милые чиби, коты и пастельные цвета.\n\nДелаю стикерпаки и аватарки на заказ.',
         socials: [
             { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' },
