@@ -5,9 +5,9 @@ const usersData = {
         avatar: 'images/Creator_1.jpg',
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
-            { label: 'VK', url: 'https://vk.com' },
-            { label: 'TG', url: 'https://t.me' },
-            { label: 'Art', url: '' }
+            { label: 'VK', url: 'https://vk.com', icon: 'images/social_vk.jpg' },
+            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
+            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/adaman1/500/500',
@@ -23,8 +23,8 @@ const usersData = {
         avatar: 'images/Creator_2.jpg',
         info: 'Тёмная эстетика, мистика и контрастные цвета.\n\nРисую иллюстрации к авторским историям и комиксам. Открыт(а) к заказам.',
         socials: [
-            { label: 'VK', url: '' },
-            { label: 'TG', url: 'https://t.me' }
+            { label: 'VK', url: '', icon: 'images/social_vk.jpg' },
+            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/artist2_1/500/500',
@@ -39,8 +39,8 @@ const usersData = {
         avatar: 'images/Creator_3.jpg',
         info: 'Персонажи с загадочным взглядом и светлыми волосами.\n\nВ свободное время экспериментирую с цветом и светом.',
         socials: [
-            { label: 'TG', url: '' },
-            { label: 'Inst', url: '' }
+            { label: 'TG', url: '', icon: 'images/social_tg.jpg' },
+            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/void1/500/500',
@@ -55,8 +55,8 @@ const usersData = {
         avatar: 'images/Creator_4.jpg',
         info: 'Динамичные скетчи, красные акценты и характерные персонажи.\n\nРаботы регулярно обновляются.',
         socials: [
-            { label: 'VK', url: 'https://vk.com' },
-            { label: 'TG', url: '' }
+            { label: 'VK', url: 'https://vk.com', icon: 'images/social_vk.jpg' },
+            { label: 'TG', url: '', icon: 'images/social_tg.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/m4wer1/500/500',
@@ -68,19 +68,25 @@ const usersData = {
         ]
     },
     user5: {
-        name: 'PixelFox',
+        name: 'DeersphereStudios',
         avatar: 'images/Creator_5.jpg',
-        info: 'Пиксель-арт, фурри и ретро-игры.\n\nСоздаю спрайты и небольшие анимации для инди-проектов.',
+        previews: [
+            'images/Creator_5_mini_1.jpg',
+            'images/Creator_5_mini_2.jpg',
+            'images/Creator_5_mini_3.jpg'
+        ],
+        info: 'DeersphereStudios — автор комиксов и иллюстраций с Майклом (Mychael) и светлячком (firefly).\n\nРаботы в синих и тёплых тонах, короткие комиксы и зарисовки персонажей.\n\n⚠️ Все работы помечены: «Не для коммерческого использования».',
         socials: [
-            { label: 'VK', url: 'https://vk.com' },
-            { label: 'TG', url: 'https://t.me' },
-            { label: 'Boosty', url: '' }
+            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
+            { label: 'Tumblr', url: 'https://tumblr.com', icon: 'images/social_tumblr.jpg' },
+            { label: 'VK', url: '', icon: 'images/social_vk.jpg' } // пустая ссылка -> "Ссылка не действительна"
         ],
         works: [
-            'https://picsum.photos/seed/pixelfox1/500/500',
-            'https://picsum.photos/seed/pixelfox2/500/500',
-            'https://picsum.photos/seed/pixelfox3/500/500',
-            'https://picsum.photos/seed/pixelfox4/500/500'
+            'images/Creator_5_work_1.jpg',
+            'images/Creator_5_work_2.jpg',
+            'images/Creator_5_work_3.jpg',
+            'images/Creator_5_work_4.jpg',
+            'images/Creator_5_work_5.jpg'
         ]
     },
     user6: {
@@ -88,8 +94,8 @@ const usersData = {
         avatar: 'images/Creator_6.jpg',
         info: 'Нежные акварельные иллюстрации, звёзды и ночное небо.\n\nРисую обложки, постеры и открытки.',
         socials: [
-            { label: 'TG', url: 'https://t.me' },
-            { label: 'Inst', url: 'https://instagram.com' }
+            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
+            { label: 'Tumblr', url: 'https://tumblr.com', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/lunaart1/500/500',
@@ -104,8 +110,8 @@ const usersData = {
         avatar: 'images/Creator_7.jpg',
         info: 'Мрачный стиль, монстры и персонажи в духе тёмного фэнтези.\n\nЛюблю детализацию и работу с тенями.',
         socials: [
-            { label: 'VK', url: '' },
-            { label: 'Art', url: '' }
+            { label: 'VK', url: '', icon: 'images/social_vk.jpg' },
+            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/kaiman1/500/500',
@@ -119,9 +125,9 @@ const usersData = {
         avatar: 'images/Creator_8.jpg',
         info: 'Милые чиби, коты и пастельные цвета.\n\nДелаю стикерпаки и аватарки на заказ.',
         socials: [
-            { label: 'TG', url: 'https://t.me' },
-            { label: 'VK', url: 'https://vk.com' },
-            { label: 'Inst', url: '' }
+            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
+            { label: 'VK', url: 'https://vk.com', icon: 'images/social_vk.jpg' },
+            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/shironeko1/500/500',
@@ -196,15 +202,19 @@ function renderUsers() {
         nameSpan.textContent = user.name;
         nameSpan.addEventListener('click', () => openPortfolio(userId));
 
-        // 3 превью рисунка под иконкой
+        // 3 превью рисунка под иконкой (используем user.previews, если заданы)
         const previewsDiv = document.createElement('div');
         previewsDiv.className = 'user-previews';
 
-        user.works.slice(0, 3).forEach((workUrl, idx) => {
+        const previewList = (user.previews && user.previews.length)
+            ? user.previews
+            : user.works.slice(0, 3);
+
+        previewList.slice(0, 3).forEach((previewUrl, idx) => {
             const previewItem = document.createElement('div');
             previewItem.className = 'user-preview-item';
             previewItem.title = `${user.name} — рисунок ${idx + 1}`;
-            previewItem.innerHTML = `<img src="${workUrl}" alt="Превью ${idx + 1}">`;
+            previewItem.innerHTML = `<img src="${previewUrl}" alt="Превью ${idx + 1}">`;
             previewItem.addEventListener('click', () => openPortfolio(userId));
             previewsDiv.appendChild(previewItem);
         });
@@ -233,8 +243,13 @@ function openPortfolio(userId) {
         const btn = document.createElement('button');
         btn.className = 'social-btn';
         btn.type = 'button';
-        btn.textContent = social.label;
         btn.title = social.url ? `Перейти: ${social.label}` : 'Ссылка не действительна';
+
+        if (social.icon) {
+            btn.innerHTML = `<img src="${social.icon}" alt="${social.label}">`;
+        } else {
+            btn.textContent = social.label;
+        }
 
         btn.addEventListener('click', () => {
             if (!social.url || social.url.trim() === '') {
@@ -264,7 +279,7 @@ function openPortfolio(userId) {
     // Информация от художника справа
     artistInfoContent.textContent = user.info || 'Информация пока не добавлена.';
 
-    // Сброс прокрутки галереи и инфо
+    // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
 
     // Переход на экран портфолио
