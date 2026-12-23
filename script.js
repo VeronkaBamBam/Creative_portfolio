@@ -209,7 +209,7 @@ function showToast(message) {
     }, 2600);
 }
 
-// Fallback для аватара, если файла ещё нет в папке images/
+// Fallback для аватара
 function attachAvatarFallback(img, seed) {
     img.addEventListener('error', function handler() {
         img.removeEventListener('error', handler);
@@ -269,7 +269,7 @@ function renderUsers() {
     });
 }
 
-// Открытие страницы пользователя (Макет 2)
+// Открытие страницы пользователя
 function openPortfolio(userId) {
     const user = usersData[userId];
     if (!user) return;
@@ -305,7 +305,7 @@ function openPortfolio(userId) {
         socialLinks.appendChild(btn);
     });
 
-    // Сохраняем список работ текущего автора для листания в модальном окне
+    // Сохраняем список работ для листания в модальном окне
     activeWorks = user.works || [];
     activeWorkIndex = 0;
     activeUserName = user.name;
@@ -340,7 +340,7 @@ function openPortfolio(userId) {
     // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
 
-    // Индивидуальный фон для конкретного пользователя
+    // Индивидуальный фон для 5-го пользователя
     if (user.background) {
         portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
         portfolioScreen.classList.add('custom-bg');
@@ -364,7 +364,7 @@ backButton.addEventListener('click', () => {
     document.body.classList.remove('portfolio-open');
 });
 
-// Обновление изображения в модальном окне по индексу
+// Обновление изображения в модальном окне
 function renderModalImage() {
     if (!activeWorks.length) return;
     const workUrl = activeWorks[activeWorkIndex];
@@ -376,7 +376,7 @@ function renderModalImage() {
     nextImage.style.display = showNav ? 'flex' : 'none';
 }
 
-// Открытие модального окна с работой по индексу
+// Открытие модального окна
 function openImageModal(index) {
     if (!activeWorks.length) return;
     activeWorkIndex = ((index % activeWorks.length) + activeWorks.length) % activeWorks.length;
@@ -385,7 +385,7 @@ function openImageModal(index) {
     document.body.classList.add('modal-open');
 }
 
-// Листание вперёд / назад
+// Листание
 function showPrevImage() {
     if (activeWorks.length <= 1) return;
     activeWorkIndex = (activeWorkIndex - 1 + activeWorks.length) % activeWorks.length;
