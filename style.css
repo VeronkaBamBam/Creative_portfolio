@@ -165,7 +165,7 @@ body.portfolio-open {
 .contact-box {
     margin-top: 80px;
     width: 100%;
-    max-width: 520px;
+    max-width: 720px;
     border: 3px solid #111;
     background-color: rgba(255, 255, 255, 0.55);
     backdrop-filter: blur(8px);
@@ -177,18 +177,19 @@ body.portfolio-open {
     gap: 12px;
 }
 
-.contact-box h2 {
-    font-size: 1.3rem;
-    padding-bottom: 10px;
-    border-bottom: 2px solid #111;
+.contact-text {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #111;
 }
 
 .contact-email {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
     font-weight: 700;
     color: #111;
     text-decoration: underline;
     transition: opacity 0.2s;
+    word-break: break-word;
 }
 
 .contact-email:hover {
