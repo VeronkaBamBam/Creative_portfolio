@@ -33,6 +33,7 @@ const usersData = {
     user2: {
         name: 'Художник 2',
         avatar: 'images/icons/Creator_2.jpg',
+        background: '#9966CC',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -69,6 +70,7 @@ const usersData = {
     user3: {
         name: 'Void',
         avatar: 'images/icons/Creator_3.jpg',
+        background: '#9966CC',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -105,6 +107,7 @@ const usersData = {
     user4: {
         name: 'M4wer',
         avatar: 'images/icons/Creator_4.jpg',
+        background: '#9966CC',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -179,6 +182,7 @@ const usersData = {
     user6: {
         name: 'LunaArt',
         avatar: 'images/icons/Creator_6.jpg',
+        background: '#9966CC',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
@@ -215,6 +219,7 @@ const usersData = {
     user7: {
         name: 'Kaiman',
         avatar: 'images/icons/Creator_7.jpg',
+        background: '#9966CC',
         previews: [
             'images/art/mini/Creator_5_art_1mini.jpg',
             'images/art/mini/Creator_5_art_2mini.jpg',
