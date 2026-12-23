@@ -106,23 +106,23 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1.jpg'
+                full: 'images/art/full/Creator_5_art_1full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
-                full: 'images/art/full/Creator_5_art_2.jpg'
+                full: 'images/art/full/Creator_5_art_2full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_3mini.jpg',
-                full: 'images/art/full/Creator_5_art_3.jpg'
+                full: 'images/art/full/Creator_5_art_3full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_4mini.jpg',
-                full: 'images/art/full/Creator_5_art_4.jpg'
+                full: 'images/art/full/Creator_5_art_4full.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_5mini.jpg',
-                full: 'images/art/full/Creator_5_art_5.jpg'
+                full: 'images/art/full/Creator_5_art_5full.jpg'
             }
         ]
     },
