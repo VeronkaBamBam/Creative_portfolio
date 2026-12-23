@@ -106,7 +106,7 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_5_art_1mini.jpg',
-                full: 'images/art/full/Creator_5_art_1.jpg' // укажите свой путь к полноразмерной версии
+                full: 'images/art/full/Creator_5_art_1.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_5_art_2mini.jpg',
@@ -170,6 +170,7 @@ const usersData = {
     user8: {
         name: 'Shiro_Neko',
         avatar: 'images/icons/Creator_8.jpg',
+        background: 'images/backgrounds/Creator_8_background.png',
         previews: [
             'images/art/mini/Creator_8_art_1mini.jpg',
             'images/art/mini/Creator_8_art_2mini.jpg',
@@ -184,7 +185,7 @@ const usersData = {
         works: [
             {
                 thumb: 'images/art/mini/Creator_8_art_1mini.jpg',
-                full: 'images/art/full/Creator_8_art_1.jpg' // при необходимости укажите свои пути
+                full: 'images/art/full/Creator_8_art_1.jpg'
             },
             {
                 thumb: 'images/art/mini/Creator_8_art_2mini.jpg',
@@ -251,7 +252,7 @@ function normalizeWork(work) {
     };
 }
 
-// Отрисовка главного экрана с превью (по 3 картинки под аватаром)
+// Отрисовка главного экрана с превью
 function renderUsers() {
     usersGrid.innerHTML = '';
 
@@ -303,7 +304,7 @@ function renderUsers() {
     });
 }
 
-// Проверка: строка является цветом, а не путём к файлу
+// Проверка: строка является цветом
 function isColorValue(value) {
     if (typeof value !== 'string') return false;
     const v = value.trim();
@@ -312,6 +313,35 @@ function isColorValue(value) {
         /^rgba?\(/i.test(v) ||
         /^hsla?\(/i.test(v)
     );
+}
+
+// Применение индивидуального фона
+function applyUserBackground(user) {
+    // Сброс предыдущего фона
+    portfolioScreen.classList.remove('custom-bg', 'bg-image', 'bg-color');
+    portfolioScreen.style.removeProperty('--portfolio-bg');
+    portfolioScreen.style.removeProperty('--portfolio-bg-color');
+
+    if (!user.background) return;
+
+    if (isColorValue(user.background)) {
+        portfolioScreen.classList.add('custom-bg', 'bg-color');
+        portfolioScreen.style.setProperty('--portfolio-bg-color', user.background);
+        return;
+    }
+
+    // Картинка: включаем сразу, но проверяем, что файл существует
+    portfolioScreen.classList.add('custom-bg', 'bg-image');
+    portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
+
+    const testImg = new Image();
+    testImg.onerror = () => {
+        // Если картинка не найдена (404) — убираем кастомный фон
+        portfolioScreen.classList.remove('custom-bg', 'bg-image');
+        portfolioScreen.style.removeProperty('--portfolio-bg');
+        console.warn('Фон пользователя не найден:', user.background);
+    };
+    testImg.src = user.background;
 }
 
 // Открытие страницы пользователя
@@ -350,12 +380,12 @@ function openPortfolio(userId) {
         socialLinks.appendChild(btn);
     });
 
-    // Нормализуем работы: каждая становится объектом { thumb, full }
+    // Нормализуем работы
     activeWorks = (user.works || []).map(normalizeWork);
     activeWorkIndex = 0;
     activeUserName = user.name;
 
-    // Галерея рисунков (используем только thumb-версии)
+    // Галерея рисунков (thumb-версии)
     portfolioGallery.innerHTML = '';
     activeWorks.forEach((work, index) => {
         const item = document.createElement('div');
@@ -365,9 +395,7 @@ function openPortfolio(userId) {
         item.title = `${user.name} — Рисунок ${index + 1}`;
         item.innerHTML = `<img src="${work.thumb}" alt="Картинка ${index + 1}" loading="lazy" decoding="async">`;
 
-        item.addEventListener('click', () => {
-            openImageModal(index);
-        });
+        item.addEventListener('click', () => openImageModal(index));
 
         item.addEventListener('keydown', (e) => {
             if (e.key === 'Enter' || e.key === ' ') {
@@ -385,26 +413,8 @@ function openPortfolio(userId) {
     // Сброс прокрутки галереи
     portfolioGallery.scrollTop = 0;
 
-    // Индивидуальный фон: картинка или цвет
-    if (user.background) {
-        portfolioScreen.classList.add('custom-bg');
-
-        if (isColorValue(user.background)) {
-            portfolioScreen.classList.remove('bg-image');
-            portfolioScreen.classList.add('bg-color');
-            portfolioScreen.style.setProperty('--portfolio-bg-color', user.background);
-            portfolioScreen.style.removeProperty('--portfolio-bg');
-        } else {
-            portfolioScreen.classList.remove('bg-color');
-            portfolioScreen.classList.add('bg-image');
-            portfolioScreen.style.setProperty('--portfolio-bg', `url("${user.background}")`);
-            portfolioScreen.style.removeProperty('--portfolio-bg-color');
-        }
-    } else {
-        portfolioScreen.classList.remove('custom-bg', 'bg-image', 'bg-color');
-        portfolioScreen.style.removeProperty('--portfolio-bg');
-        portfolioScreen.style.removeProperty('--portfolio-bg-color');
-    }
+    // Индивидуальный фон
+    applyUserBackground(user);
 
     // Переход на экран портфолио
     document.body.classList.add('portfolio-open');
@@ -421,14 +431,13 @@ backButton.addEventListener('click', () => {
     document.body.classList.remove('portfolio-open');
 });
 
-// Обновление изображения в модальном окне (используем full-версию)
+// Обновление изображения в модальном окне (full-версия)
 function renderModalImage() {
     if (!activeWorks.length) return;
     const current = activeWorks[activeWorkIndex];
     const fullUrl = current.full || current.thumb;
 
     modalImage.onerror = function () {
-        // Если полноразмерная не загрузилась — показать хотя бы миниатюру
         if (current.thumb && modalImage.src !== current.thumb) {
             modalImage.src = current.thumb;
         }
