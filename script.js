@@ -9,7 +9,7 @@ const usersData = {
             'images/art/mini/Creator_1_art_2mini.jpg',
             'images/art/mini/Creator_1_art_3mini.jpg'
         ],
-        info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
+        info: 'Привет! Я Adaman, Начинающий художник.\n\nЛюблю в основном рисовать скетчи или простенькие картинки для практики в светотени, перспективу и пропорции.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
             { label: 'X', url: 'https://x.com/Adaman_anime', icon: 'images/icons/x_icon.jpg' },
             { label: 'TG', url: 'https://t.me/adamanhalupa', icon: 'images/icons/tg_icon.jpg' },
