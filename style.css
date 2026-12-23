@@ -36,11 +36,12 @@ body.portfolio-open {
     will-change: transform;
 
     /* Фон главной страницы */
-    background-image: url('images/Background.jpg');
+    background-image: url('images/background.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    background-color: #ffffff; /* запасной цвет, если картинка не загрузится */
 }
 
 /* Верхняя полупрозрачная панель в стиле */
