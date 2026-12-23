@@ -5,9 +5,9 @@ const usersData = {
         avatar: 'images/Creator_1.jpg',
         info: 'Привет! Я Adaman, рисую персонажей в стиле стикер-арт и аниме.\n\nЛюблю яркие цвета, уютные свитера и милых персонажей.\n\nПо вопросам артов и коллабораций пишите в соцсети.',
         socials: [
-            { label: 'VK', url: 'https://vk.com', icon: 'images/social_vk.jpg' },
-            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' },
-            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
+            { label: 'VK', url: '', icon: 'images/social_vk.jpg' }, // пустая ссылка -> "Ссылка не действительна"
+            { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }, // пустая ссылка -> "Ссылка не действительна"
+            { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' } // пустая ссылка -> "Ссылка не действительна"
         ],
         works: [
             'https://picsum.photos/seed/adaman1/500/500',
@@ -24,7 +24,7 @@ const usersData = {
         info: 'Тёмная эстетика, мистика и контрастные цвета.\n\nРисую иллюстрации к авторским историям и комиксам. Открыт(а) к заказам.',
         socials: [
             { label: 'VK', url: '', icon: 'images/social_vk.jpg' },
-            { label: 'TG', url: 'https://t.me', icon: 'images/social_tg.jpg' }
+            { label: 'TG', url: 'https://t.me', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/artist2_1/500/500',
@@ -39,7 +39,7 @@ const usersData = {
         avatar: 'images/Creator_3.jpg',
         info: 'Персонажи с загадочным взглядом и светлыми волосами.\n\nВ свободное время экспериментирую с цветом и светом.',
         socials: [
-            { label: 'TG', url: '', icon: 'images/social_tg.jpg' },
+            { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' },
             { label: 'Tumblr', url: '', icon: 'images/social_tumblr.jpg' }
         ],
         works: [
@@ -56,7 +56,7 @@ const usersData = {
         info: 'Динамичные скетчи, красные акценты и характерные персонажи.\n\nРаботы регулярно обновляются.',
         socials: [
             { label: 'VK', url: 'https://vk.com', icon: 'images/social_vk.jpg' },
-            { label: 'TG', url: '', icon: 'images/social_tg.jpg' }
+            { label: 'TG', url: '', icon: 'images/icons/tg_icon.jpg' }
         ],
         works: [
             'https://picsum.photos/seed/m4wer1/500/500',
