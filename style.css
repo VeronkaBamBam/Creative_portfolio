@@ -24,7 +24,7 @@ body.portfolio-open {
     overflow: hidden;
 }
 
-/* ================= ГЛАВНЫЙ ЭКРАН (Макет 1) ================= */
+/* == ГЛАВНЫЙ ЭКРАН == */
 .users-screen {
     width: 100%;
     min-height: 100vh;
@@ -44,7 +44,7 @@ body.portfolio-open {
     background-color: #ffffff; /* запасной цвет, если картинка не загрузится */
 }
 
-/* Верхняя полупрозрачная панель в стиле portfolio-header */
+/* Верхняя полупрозрачная панель в стиле */
 .users-header {
     position: sticky;
     top: 0;
@@ -130,7 +130,7 @@ body.portfolio-open {
     text-decoration: underline;
 }
 
-/* 3 вертикальных превью рисунка под иконкой (как на Макете 1) */
+/* 3 вертикальных превью рисунка под иконкой */
 .user-previews {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -160,7 +160,7 @@ body.portfolio-open {
     display: block;
 }
 
-/* ================= ОКОШКО С КОНТАКТАМИ ВНИЗУ ================= */
+/* == ОКОШКО С КОНТАКТАМИ ВНИЗУ == */
 .contact-box {
     margin-top: 80px;
     width: 100%;
@@ -192,7 +192,7 @@ body.portfolio-open {
     opacity: 0.65;
 }
 
-/* ================= ЭКРАН ПОРТФОЛИО (Макет 2) ================= */
+/* == ЭКРАН ПОРТФОЛИО == */
 .portfolio-screen {
     position: fixed;
     inset: 0;
@@ -319,7 +319,7 @@ body.portfolio-open {
     overflow: hidden;
 }
 
-/* Сетка картинок слева (2 колонки) */
+/* Сетка картинок слева */
 .portfolio-gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -375,7 +375,7 @@ body.portfolio-open {
     white-space: pre-line;
 }
 
-/* ================= МОДАЛЬНОЕ ОКНО ПРОСМОТРА ================= */
+/* == МОДАЛЬНОЕ ОКНО ПРОСМОТРА == */
 .modal {
     display: none;
     position: fixed;
@@ -437,7 +437,7 @@ body.portfolio-open {
     text-align: center;
 }
 
-/* ================= ВСПЛЫВАЮЩЕЕ СООБЩЕНИЕ ================= */
+/* == ВСПЛЫВАЮЩЕЕ СООБЩЕНИЕ == */
 .toast {
     position: fixed;
     bottom: 30px;
@@ -461,7 +461,7 @@ body.portfolio-open {
     transform: translateX(-50%) translateY(0);
 }
 
-/* ================= АДАПТИВНОСТЬ ================= */
+/* == АДАПТИВНОСТЬ == */
 @media (max-width: 900px) {
     .users-grid {
         grid-template-columns: repeat(2, 1fr);
