@@ -71,9 +71,9 @@ const usersData = {
         name: 'DeersphereStudios',
         avatar: 'images/icons/Creator_5.jpg',
         previews: [
-            'images/art/mini/Creator_5_mini_1.jpg',
-            'images/art/mini/Creator_5_mini_2.jpg',
-            'images/art/mini/Creator_5_mini_3.jpg'
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg'
         ],
         info: 'DeersphereStudios — hiya im cheea! (they/them) | 25+ | currently working on Mushroom Oasis on itch.io 🍄❤️ this blog will mostly be doodles, quick updates and behind-the-scenes for ongoing projects!',
         socials: [
@@ -82,11 +82,11 @@ const usersData = {
             { label: 'VK', url: '', icon: 'images/icons/wk_icon.jpg' } // пустая ссылка -> "Ссылка не действительна"
         ],
         works: [
-            'images/art/mini/Creator_5_mini_1.jpg',
-            'images/art/mini/Creator_5_mini_2.jpg',
-            'images/art/mini/Creator_5_mini_3.jpg',
-            'images/art/mini/Creator_5_mini_4.jpg',
-            'images/art/mini/Creator_5_mini_5.jpg'
+            'images/art/mini/Creator_5_art_1mini.jpg',
+            'images/art/mini/Creator_5_art_2mini.jpg',
+            'images/art/mini/Creator_5_art_3mini.jpg',
+            'images/art/mini/Creator_5_art_4mini.jpg',
+            'images/art/mini/Creator_5_art_5mini.jpg'
         ]
     },
     user6: {
