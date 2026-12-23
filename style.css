@@ -28,21 +28,47 @@ body.portfolio-open {
 .users-screen {
     width: 100%;
     min-height: 100vh;
-    padding: 50px 20px 90px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: flex-start; /* Верхнее выравнивание для прокрутки вниз */
+    align-items: stretch;
+    justify-content: flex-start;
     transition: transform 0.6s ease, opacity 0.6s ease;
     will-change: transform;
 }
 
-.users-screen h1 {
-    font-size: 3rem;
-    font-weight: 700;
-    margin-bottom: 55px;
-    text-align: center;
+/* Верхняя полупрозрачная панель в стиле portfolio-header */
+.users-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+    background-color: rgba(204, 204, 204, 0.55);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 3px solid rgba(17, 17, 17, 0.55);
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.users-header h1 {
+    /* Текст полностью непрозрачный, несмотря на полупрозрачную панель */
+    opacity: 1;
     color: #111;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.15;
+}
+
+.users-content {
+    width: 100%;
+    padding: 55px 20px 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .users-grid {
@@ -124,6 +150,38 @@ body.portfolio-open {
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+/* ================= ОКОШКО С КОНТАКТАМИ ВНИЗУ ================= */
+.contact-box {
+    margin-top: 80px;
+    width: 100%;
+    max-width: 520px;
+    border: 3px solid #111;
+    background: #fafafa;
+    padding: 25px 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-box h2 {
+    font-size: 1.3rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #111;
+}
+
+.contact-email {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #111;
+    text-decoration: underline;
+    transition: opacity 0.2s;
+}
+
+.contact-email:hover {
+    opacity: 0.65;
 }
 
 /* ================= ЭКРАН ПОРТФОЛИО (Макет 2) ================= */
@@ -341,6 +399,7 @@ body.portfolio-open {
         transform: scale(0.85);
         opacity: 0;
     }
+
     to {
         transform: scale(1);
         opacity: 1;
@@ -401,6 +460,14 @@ body.portfolio-open {
         gap: 45px 30px;
     }
 
+    .users-header {
+        padding: 14px 20px;
+    }
+
+    .users-header h1 {
+        font-size: 2rem;
+    }
+
     .portfolio-body {
         grid-template-columns: 1fr;
         overflow-y: auto;
@@ -431,19 +498,27 @@ body.portfolio-open {
 }
 
 @media (max-width: 560px) {
-    .users-screen {
-        padding: 30px 15px 60px;
+    .users-content {
+        padding: 35px 15px 60px;
     }
 
-    .users-screen h1 {
-        font-size: 2rem;
-        margin-bottom: 35px;
+    .users-header {
+        padding: 12px 15px;
+    }
+
+    .users-header h1 {
+        font-size: 1.6rem;
     }
 
     .users-grid {
         grid-template-columns: 1fr;
         gap: 45px;
         max-width: 320px;
+    }
+
+    .contact-box {
+        margin-top: 55px;
+        padding: 20px;
     }
 
     .portfolio-gallery {
